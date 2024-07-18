@@ -1,0 +1,1 @@
+![](https://github.com/ewol23/How-to-Create-a-New-User-in-Active-Directory-2019-/blob/26ef26ddd4971d42483a59179da814270385e2b8/unnamed.png)
